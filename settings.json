@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "galieechmc.aternos.me",
+    "port": 33795,
     "version": "",
     "try-creative": false
   },
